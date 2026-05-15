@@ -125,3 +125,6 @@ and loyalty incentives.
 
 Long-term contracts significantly reduce churn.
 
+
+Project done by
+Igwe Cherie
